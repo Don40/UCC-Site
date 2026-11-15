@@ -14,7 +14,7 @@
                     data-param5="" data-param6="" data-param7="" data-param8="" data-param9="" data-param10=""
                     data-description="Union Christian College scenic view">
                     <!-- MAIN IMAGE -->
-                    <img src="{{ asset('assets/images/slider/slide1.jpg') }}" alt="" data-bgposition="center center"
+                    <img src="{{ asset('assets/images/slider/slide-01.jpg') }}" alt="" data-bgposition="center center"
                         data-bgfit="cover" data-bgrepeat="no-repeat" data-bgparallax="10" class="rev-slidebg"
                         data-no-retina />
 
@@ -122,7 +122,7 @@
                     data-param3="" data-param4="" data-param5="" data-param6="" data-param7="" data-param8=""
                     data-param9="" data-param10="" data-description="Union Christian College scenic view">
                     <!-- MAIN IMAGE -->
-                    <img src="{{ asset('assets/images/slider/slide2.jpg') }}" alt="" data-bgposition="center center"
+                    <img src="{{ asset('assets/images/slider/slide-02.jpg') }}" alt="" data-bgposition="center center"
                         data-bgfit="cover" data-bgrepeat="no-repeat" data-bgparallax="10" class="rev-slidebg"
                         data-no-retina />
 
@@ -241,7 +241,7 @@
                     data-param8="" data-param9="" data-param10=""
                     data-description="Union Christian College scenic view">
                     <!-- MAIN IMAGE -->
-                    <img src="{{ asset('assets/images/slider/slide3.jpg') }}" alt="" data-bgposition="center center"
+                    <img src="{{ asset('assets/images/slider/slide-03.jpg') }}" alt="" data-bgposition="center center"
                         data-bgfit="cover" data-bgrepeat="no-repeat" data-bgparallax="10" class="rev-slidebg"
                         data-no-retina />
 
@@ -359,7 +359,7 @@
                     data-param8="" data-param9="" data-param10=""
                     data-description="Union Christian College scenic view">
                     <!-- MAIN IMAGE -->
-                    <img src="{{ asset('assets/images/slider/slide4.png') }}" alt="" data-bgposition="center center"
+                    <img src="{{ asset('assets/images/slider/slide-04.jpg') }}" alt="" data-bgposition="center center"
                         data-bgfit="cover" data-bgrepeat="no-repeat" data-bgparallax="10" class="rev-slidebg"
                         data-no-retina />
 
@@ -477,7 +477,7 @@
                     data-param5="" data-param6="" data-param7="" data-param8="" data-param9="" data-param10=""
                     data-description="Union Christian College scenic view">
                     <!-- MAIN IMAGE -->
-                    <img src="{{ asset('assets/images/slider/slide3.jpg') }}" alt="" data-bgposition="center center"
+                    <img src="{{ asset('assets/images/slider/slide-05.jpg') }}" alt="" data-bgposition="center center"
                         data-bgfit="cover" data-bgrepeat="no-repeat" data-bgparallax="10" class="rev-slidebg"
                         data-no-retina />
 
@@ -595,7 +595,7 @@
                     data-param5="" data-param6="" data-param7="" data-param8="" data-param9="" data-param10=""
                     data-description="Union Christian College scenic view">
                     <!-- MAIN IMAGE -->
-                    <img src="{{ asset('assets/images/slider/2.jpg') }}" alt="" data-bgposition="center center"
+                    <img src="{{ asset('assets/images/slider/slide-06.jpg') }}" alt="" data-bgposition="center center"
                         data-bgfit="cover" data-bgrepeat="no-repeat" data-bgparallax="10" class="rev-slidebg"
                         data-no-retina />
 
