@@ -2,8 +2,36 @@
 
 @source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
 @source '../../storage/framework/views/*.php';
+@source '../../resources/views/**/*.blade.php';
 
 @theme {
-    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
-        'Segoe UI Symbol', 'Noto Color Emoji';
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif;
+    --color-brand: #14395c;
+    --color-brand-light: #2c6ea3;
+    --color-accent: #f0a500;
+}
+
+@keyframes ticker-x {
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+@keyframes ticker-y {
+    to {
+        transform: translateY(-50%);
+    }
+}
+
+.ticker-x {
+    animation: ticker-x 30s linear infinite;
+}
+
+.ticker-y {
+    animation: ticker-y 25s linear infinite;
+}
+
+.ticker-x:hover,
+.ticker-y:hover {
+    animation-play-state: paused;
 }

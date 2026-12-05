@@ -1,72 +1,49 @@
-<!-- About Us -->
-<div class="section-area section-sp1">
-    <div class="container">
-        <div class="row">
-            <div class="col-lg-8 col-md-7 col-sm-12">
-                <div class="courses-post">
-                    <div class="ttr-post-media media-effect">
-                        <div class="video-container">
-                            <video class="w-100" controls preload="metadata">
-                                <source src="{{ asset('assets/download/UCC_Promotional_video.mp4') }}" type="video/mp4">
-                                Your browser does not support the video tag.
-                            </video>
-                        </div>
-                    </div>
-                </div>
+@php
+    $notices = [
+        ['label' => 'Notification of Reopening of the Institution for the 1st Semester students for the Academic Year 2025-2026', 'url' => 'https://www.uccollegemeghalaya.ac.in/notice/notification-of-reopening-of-the-institution-for-the-1st-semester-students-for-the-academic-year-2025-2026'],
+        ['label' => 'Notification of Reopening For 3rd & 5th Semester', 'url' => 'https://www.uccollegemeghalaya.ac.in/notice/notification-of-reopening-for-3rd-5th-semester'],
+        ['label' => 'North East NSS Festival Flyer', 'url' => 'https://www.uccollegemeghalaya.ac.in/notice/north-east-nss-festival-flyer'],
+        ['label' => 'North East NSS Festival 2025', 'url' => 'https://www.uccollegemeghalaya.ac.in/notice/north-east-nss-festival-2025-1'],
+        ['label' => 'Advertisment for Department of Education', 'url' => 'https://www.uccollegemeghalaya.ac.in/notice/advertisment-for-department-of-education-1'],
+        ['label' => 'Faculty Development Programme', 'url' => 'https://www.uccollegemeghalaya.ac.in/notice/faculty-development-programme'],
+        ['label' => 'Standard Operation Procedure (SOP) for Admission 2025', 'url' => 'https://www.uccollegemeghalaya.ac.in/notice/standard-operation-procedure-sop-for-admission-2025-1'],
+        ['label' => 'FYUP Courses and Subject Domains for CUET 2025', 'url' => 'https://www.uccollegemeghalaya.ac.in/notice/fyup-courses-and-subject-domains-for-cuet-2025'],
+    ];
+@endphp
+
+<section class="bg-white py-16">
+    <div class="mx-auto grid max-w-7xl gap-10 px-4 lg:grid-cols-3">
+        <div class="lg:col-span-2">
+            <div class="overflow-hidden rounded-2xl bg-black shadow-lg">
+                <video class="aspect-video w-full" controls preload="metadata">
+                    <source src="{{ asset('assets/download/UCC_Promotional_video.mp4') }}" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
             </div>
-            <div class="col-lg-4 col-md-5 col-sm-12 m-b30">
-                <div class="bg-secondary text-white contact-info-bx m-b30">
-                    <h3 class="m-b10 title-head">Notice <span>Board</span></h3>
-                    <marquee behavior='loop' direction='up' scrollamount="3" onmouseover='this.stop();'
-                        onmouseout='this.start();' height="355">
-                        <ul class="list-arrow white">
-                            <li><img src="{{ asset('assets/images/new.gif') }}" width="30" height="20">
-                                <a href="https://www.uccollegemeghalaya.ac.in/notice/notification-of-reopening-of-the-institution-for-the-1st-semester-students-for-the-academic-year-2025-2026"
-                                    target="_blank" style="color:white;">Notification of Reopening of the Institution
-                                    for the 1st Semester students for the Academic Year 2025-2026</a>
-                            </li>
-                            <li><img src="{{ asset('assets/images/new.gif') }}" width="30" height="20">
-                                <a href="https://www.uccollegemeghalaya.ac.in/notice/notification-of-reopening-for-3rd-5th-semester"
-                                    target="_blank" style="color:white;">Notification of Reopening For 3rd & 5th
-                                    Semester</a>
-                            </li>
-                            <li><img src="{{ asset('assets/images/new.gif') }}" width="30" height="20">
-                                <a href="https://www.uccollegemeghalaya.ac.in/notice/north-east-nss-festival-flyer"
-                                    target="_blank" style="color:white;">North East NSS Festival Flyer</a>
-                            </li>
-                            <li><img src="{{ asset('assets/images/new.gif') }}" width="30" height="20">
-                                <a href="https://www.uccollegemeghalaya.ac.in/notice/north-east-nss-festival-2025-1"
-                                    target="_blank" style="color:white;">North East NSS Festival 2025</a>
-                            </li>
-                            <li><img src="{{ asset('assets/images/new.gif') }}" width="30" height="20">
-                                <a href="https://www.uccollegemeghalaya.ac.in/notice/advertisment-for-department-of-education-1"
-                                    target="_blank" style="color:white;">Advertisment for Department of Education</a>
-                            </li>
-                            <li><img src="{{ asset('assets/images/new.gif') }}" width="30" height="20">
-                                <a href="https://www.uccollegemeghalaya.ac.in/notice/faculty-development-programme"
-                                    target="_blank" style="color:white;">Faculty Development Programme</a>
-                            </li>
-                            <li><img src="{{ asset('assets/images/new.gif') }}" width="30" height="20">
-                                <a href="https://www.uccollegemeghalaya.ac.in/notice/standard-operation-procedure-sop-for-admission-2025-1"
-                                    target="_blank" style="color:white;">Standard Operation Procedure (SOP) for
-                                    Admission 2025</a>
-                            </li>
-                            <li><img src="{{ asset('assets/images/new.gif') }}" width="30" height="20">
-                                <a href="https://www.uccollegemeghalaya.ac.in/notice/fyup-courses-and-subject-domains-for-cuet-2025"
-                                    target="_blank" style="color:white;">FYUP Courses and Subject Domains for CUET
-                                    2025</a>
-                            </li>
-                        </ul>
-                    </marquee>
-                </div>
-            </div>
-            <ul class="list-star orange" style="margin-left:20px; font-size:20px;">
-                <li>
-                    <a href="{{ route('student-corner') }}#alumni">
-                        Notable Alumni
-                    </a>
-                </li>
-            </ul>
+            <a href="{{ route('student-corner') }}#alumni"
+                class="mt-6 inline-flex items-center gap-2 rounded-full bg-brand px-5 py-2 text-sm font-semibold text-white hover:bg-brand-light">
+                Notable Alumni &rarr;
+            </a>
         </div>
+
+        <aside class="flex flex-col rounded-2xl bg-brand p-6 text-white shadow-lg">
+            <h3 class="mb-4 text-2xl font-semibold">Notice <span class="text-accent">Board</span></h3>
+            <div class="h-96 overflow-hidden">
+                <ul class="ticker-y">
+                    @foreach ([false, true] as $duplicate)
+                        @foreach ($notices as $notice)
+                            <li class="pb-4" @if ($duplicate) aria-hidden="true" @endif>
+                                <a href="{{ $notice['url'] }}" target="_blank" rel="noopener"
+                                    @if ($duplicate) tabindex="-1" @endif
+                                    class="flex gap-3 text-sm leading-relaxed hover:text-accent">
+                                    <span class="mt-0.5 shrink-0 rounded bg-accent px-1 text-[10px] font-bold uppercase text-brand">New</span>
+                                    <span>{{ $notice['label'] }}</span>
+                                </a>
+                            </li>
+                        @endforeach
+                    @endforeach
+                </ul>
+            </div>
+        </aside>
     </div>
-</div>
+</section>
